@@ -1,1 +1,1 @@
-Visit our AML channel at [Discord](https://discord.gg/QHSVGRn).
+You are welcome to visit the [AML Discord channel](https://discord.gg/QHSVGRn) if you have questions or suggestions.
