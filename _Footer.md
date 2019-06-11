@@ -1,1 +1,1 @@
-You are welcome to visit our [AML Discord channel](https://discord.gg/QHSVGRn) on the XCOM 2 Modding Server if you have any questions or suggestions.
+You are welcome to visit our [Discord channel](https://discord.gg/QHSVGRn) on the XCOM 2 Modding Server for questions or suggestions.
