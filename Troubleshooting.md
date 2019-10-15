@@ -10,12 +10,18 @@
 
 ### <a name="1-1"/> 1.1 Dialog "Please start steam first!" appears
 
+- Your Antivirus tool may prevent AML from accessing the Steam API. Especially "Comodo Cloud Antivirus" has been known to cause issues.
+
 The Steamworks documentation gives 3 reasons why this might happen:
 
-- Your Antivirus tool may prevent AML from accessing the Steam API. Especially "Comodo Cloud Antivirus" has been known to cause issues.
 - The Steam client isn't running. A running Steam client is required to provide implementations of the various Steamworks interfaces.
 - The Steam client couldn't determine the AppID of the game. Make sure you have steam_appid.txt in your game directory.
 - Your application is not running under the same user context as the Steam client, including admin privileges.
+
+In other words make sure that:
+- Steam is running
+- the file steam_appid.txt exists in the AML folder
+- neither (or both) of Steam and AML are running with admin privileges
 
 ### <a name="1-2"/> 1.2 Dialog "XCOM2 Launcher.exe - System Error" appears
 
