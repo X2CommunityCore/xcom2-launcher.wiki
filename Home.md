@@ -8,3 +8,4 @@ There is not much content yet. Feel free to create tutorials, write guides, add 
 * [[Advanced]]
 * [[Troubleshooting]]
 * [[FAQ]]
+* [[Development]]
