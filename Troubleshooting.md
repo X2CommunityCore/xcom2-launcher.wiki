@@ -1,14 +1,16 @@
 ## Content
 
-* 1 [Application not starting](#1)  
-  * 1.1 [Dialog "Please start steam first!" appears](#1-1)  
-  * 1.2 [Dialog "XCOM2 Launcher.exe - System Error" appears](#1-2)
+* [Application not starting](#app-not-starting)
+  * [Dialog "Please start steam first!" appears](#please-start-steam-first)
+  * [Dialog "XCOM2 Launcher.exe - System Error" appears](#launcher-system-error)
+* [Misc](#misc)
+  * [AML does not find any mods](#no-mods)
 
 ***
 
-## <a name="1"/> 1. Application not starting
+## Application not starting <a name="app-not-starting"/>
 
-### <a name="1-1"/> 1.1 Dialog "Please start steam first!" appears
+### Dialog "Please start steam first!" appears <a name="please-start-steam-first"/>
 
 - Your Antivirus tool may prevent AML from accessing the Steam API. Especially "Comodo Cloud Antivirus" has been known to cause issues.
 
@@ -23,10 +25,23 @@ In other words make sure that:
 - the file steam_appid.txt exists in the AML folder
 - neither (or both) of Steam and AML are running with admin privileges
 
-### <a name="1-2"/> 1.2 Dialog "XCOM2 Launcher.exe - System Error" appears
+### Dialog "XCOM2 Launcher.exe - System Error" appears <a name="launcher-system-error"/>
 
 If an error dialog similar to this is showing up, it is most likely caused by a corrupt .NET framework installation.
 
 <img src="https://user-images.githubusercontent.com/32217281/30771652-a94ae032-a001-11e7-82ee-2a08bf5336cd.png" width="350">
 
 This can potentially be fixed by following [these instructions](https://blogs.msdn.com/b/astebner/archive/2008/08/28/8904493.aspx?Redirected=true). It may be required to completely remove the .net framework, restart and then perform a fresh install.
+
+## Misc <a name="misc"/>
+
+### AML does not find any mods <a name="no-mods"/>
+
+When starting AML for the first time, it tries to detect the path to the Steam mod folder. If this (for some reason) doesn't work, it may not be able to find any mods and you may be looking at an empty mod list.
+
+Open the settings dialog _Options->Settings_ from the main menu and check the mod folders. It should contain a folder similar to this 
+
+`<steam folder>\steamapps\workshop\content\268500`
+
+where `<steam folder>` depends on the location of the steam library folder where XCOM 2 has been installed. The default 
+library folder location is `c:\program files(x86)\steam`, But it may as well be something like `d:\steamgames\` if you have another steam library folder on drive d:.
