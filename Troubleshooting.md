@@ -45,3 +45,5 @@ Open the settings dialog _Options->Settings_ from the main menu and check the mo
 
 where `<steam folder>` depends on the location of the steam library folder where XCOM 2 has been installed. The default 
 library folder location is `c:\program files(x86)\steam`, But it may as well be something like `d:\steamgames\` if you have another steam library folder on drive d:.
+
+As this is the folder where all Steam mods are installed, you will have to add it manually if it is missing.
