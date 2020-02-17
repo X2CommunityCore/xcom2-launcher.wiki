@@ -16,7 +16,7 @@ If you are already using AML and want to update you existing version to a new ve
 
 ## Using multiple versions alternately
 
-If you decide to try out a new version before overwriting your old installation:
+If you decide to try out a new version before overwriting your old installation (recommended for alpha/beta releases):
 
 * Perform the steps as you would for a fresh installation.
 * If you want to run new version with your existing configuration, copy the file `settings.json` from your existing version to the new folder.
