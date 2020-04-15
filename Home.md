@@ -6,7 +6,8 @@ There is not much content yet. Feel free to create tutorials, write guides, add 
 * [[Installation]]
 * [[Getting started]]
 * [[Advanced]]
+* [[Unofficial guides]]
 * [[Troubleshooting]]
 * [[FAQ]]
 * [[Development]]
-* [[AML User Guide]]
+
