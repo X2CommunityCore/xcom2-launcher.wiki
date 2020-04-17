@@ -1,37 +1,31 @@
 ## Content
 
-* [Resolving duplicates](#duplicate-id-workaround)
+* [Handling duplicates (mods with the same ID)](#duplicate-id-workaround)
 * [Cleaning mods](#clean-mods)
 
 ***
 
-## Resolving duplicates (v1.4) <a name="duplicate-id-workaround"/>
+## Handling duplicates (mods with the same ID) (v1.4) <a name="duplicate-id-workaround"/>
 
-AML provides a feature that aims to work around limitations, when having multiple mods that share the same mod ID. It makes it possible, to have multiple mods with the same mod identifier installed at the same time.  
-As this is an experimental feature you should know what you are doing, so it is disabled by default. You can enable it from the [settings dialog](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Getting-started#setup).
+In some cases, it can be useful to have different versions of the same mod "installed" simultaneously. A good example is the [Community Highlander BETA](https://steamcommunity.com/sharedfiles/filedetails/?id=1796402257) that is required by some mods, while other mods only depend on the [stable CHL release](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495).   
+In the past, you had to uninstall the stable Highlander before using the BETA version. It was not possible to individually enable/disable mods that have the same mod ID, because the ID is the only criteria that is evaluated when XCOM checks if a mod should be loaded. AML provides a workaround for this limitation. 
 
-**Why would I need this?**
+**How do I use this feature?**
 
-In some cases, it can be useful to have different versions of the same mod "installed" at the same time. A good example is the [Community Highlander BETA](https://steamcommunity.com/sharedfiles/filedetails/?id=1796402257) that is required by some mods, while other mods only depend on the stable CHL release.   
-In the past, you would have to uninstall the stable Highlander before using the BETA version. The reason is, that it is not possible to individually enable/disable mods that have the same mod ID, because the ID is the only criteria that is evaluated when XCOM checks if a mod should be loaded.  
+Since this is an experimental feature, this feature is disabled by default. You can enable it from the [settings dialog](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Getting-started#setup).
 
-It may also be useful for mod developers, when you have a copy of the same mod in two different folders for development purposes.
-
-
-**How do I use this?**
-
-Using the mod lists context menu, you can select one mod from a group of duplicates as the primary duplicate, by clicking _Preferred duplicate_. AML will then "disable" the other mods that share the same ID.
+Using the mod lists context menu, you can select one mod from a group of duplicates (State = Duplicate ID) as the primary duplicate, by clicking _Preferred duplicate_. AML will then "disable" the other mods that share the same ID. This is achieved by renaming the `.XComMod` files to `.XComMod-disabled`. This prevents XCOM from loading those mods. 
 
 ![](https://user-images.githubusercontent.com/936992/74284314-bdb26280-4d23-11ea-86e5-8aaa5063439a.png)
 
-After selecting a _primary_ duplicate, the mod state of all related duplicates changes to _disabled_ accordingly. You can restore everything to normal by selecting "Restore duplicates", which will re-enabled ALL mods of the respective group.
+After selecting a _primary_ duplicate, the mod state of all related mods changes to _disabled_ accordingly. You can restore everything to normal by selecting "Restore duplicates", which will re-enabled ALL mods of the respective group.
 
 ![](https://user-images.githubusercontent.com/936992/74284323-bf7c2600-4d23-11ea-902e-239fccddcb10.png)
 
-**Summary/Details**
+**Summary**
 
-- Makes it possible to have multiple mods with the same mod identifier installed at the same time
-- It is implemented by renaming the .XComMod files to .XComMod-disabled. This prevents XCOM from loading those mods. 
+- Using the AML workaround, it is possible to have multiple mods with the same mod identifier installed at the same time.
+- AML disables the duplicate mods by renaming the `.XComMod` files to `.XComMod-disabled`.
 - If there is a group of mods that have identical identifiers, one mod can be marked as primary. This will effectively disable the other mod of that group.
 - Duplicates can be enabled/disabled using the mod list context menu.
 - AML handles (updated/detect etc.) disabled mod information files normally.
