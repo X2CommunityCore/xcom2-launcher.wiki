@@ -6,11 +6,24 @@
 ***
 
 ## Mod state filters (v1.4) <a name="State-filters"/>
-You can easily filter mods by their current state (duplicate, new, conflict etc) by enabling one or more of the state filters.
+You can easily filter mods by their current state (duplicate, new, conflict etc) by clicking the desired control from the state filter bar.
+
+* You can select multiple filters at once.
+* Hovering over a filter control will show a tool-tip description.
+* The number in braces displays the number of mods that are matching the respective filter.
+* The filtering can be combined with the text filter.
+* Note that "hidden mods" are not displayed.
 
 ![AML - Mod state filter and overview](https://user-images.githubusercontent.com/936992/74283052-880c7a00-4d21-11ea-9ac2-91831e59cb49.png)
 
 ## Mod Dependencies (v1.4) <a name="Dependencies"/>
 The "Dependencies" overview panel shows dependent mods and required mods for the current selection.
+
+* The _Required mods_ list shows all mods that the currently selected mod depends on.
+* The _Dependent mods_ list shows all mods that depend on the currently selected mod.
+* You can choose to ignore specific dependencies by checking the "Ignored" checkbox.
+* You can double click on a mod, to select the respective mod in the mod-list.
+* You can directly enable/disabled dependencies by clicking the check-box.
+* You can choose to either view the real dependency or the primary duplicate (only if the "duplicate mod id workaround" is enabled in the [Settings](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Getting-started#setup)).
 
 ![AML - Dependency viewer](https://user-images.githubusercontent.com/936992/74284769-c22b4b00-4d24-11ea-87c9-43756f9f2f21.png)
