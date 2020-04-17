@@ -5,6 +5,7 @@ There is not much content yet. Feel free to create tutorials, write guides, add 
 ## Content
 * [[Installation]]
 * [[Getting started]]
+* [[Basic usage]]
 * [[Advanced]]
 * [[Unofficial guides]]
 * [[Troubleshooting]]
