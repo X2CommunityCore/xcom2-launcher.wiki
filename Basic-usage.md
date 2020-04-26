@@ -8,15 +8,31 @@
 
 ## Working with the mod list <a name="modlist"/>
 
-[TODO]
+![2020-04-26 20_05_03-Window - Kopie](https://user-images.githubusercontent.com/936992/80316083-fe3a5c00-87fb-11ea-9904-44dc93982498.png)
+
+### Mod list functions
+
+* Left click on a row to select a mod.
+* Left click on a group header (1) to **select all mods from a specific groups** ("Enable grouping" checkbox (6) must be enabled)
+* **Select multiple mods** by holding SHIFT/CTRL + left click.
+* Left click on a column header to **sort mods by a specific column**.
+* Right click on a mod to open the **mod context menu** (3).
+* Right click on a column header (2) to **show/hide different columns**.
+* Right click on a column header (2) and select "Filtering" to **apply specific filters**.
+* Quick **search a mod** by using the text filter (4).
+* Use the state filters (5) to quickly **find all mods with a specific mod state** ("Show state filters" checkbox (6) must be enabled).
+
+### Context menu
+
+The context menu (3) may show different options, depending on the type of mod (local/Workshop) and on how many mods are selected (single/multiple).
 
 ## Mod state filters (v1.4) <a name="State-filters"/>
 You can easily filter mods by their current state (duplicate, new, conflict etc) by clicking the desired control from the state filter bar.
 
-* You can select multiple filters at once.
-* Hovering over a filter control will show a tool-tip description.
-* The number in braces displays the number of mods that are matching the respective filter.
-* The filtering can be combined with the text filter.
+* You can select **multiple filters** at once.
+* Hovering over a filter control will show a **tool-tip description**.
+* The number in **braces displays the number of mods** that are matching the respective filter.
+* The filtering **can be combined with the text filter**.
 * Note that "hidden mods" are not displayed.
 
 ![AML - Mod state filter and overview](https://user-images.githubusercontent.com/936992/74283052-880c7a00-4d21-11ea-9ac2-91831e59cb49.png)
@@ -26,9 +42,9 @@ The "Dependencies" overview panel shows dependent mods and required mods for the
 
 * The _Required mods_ list shows all mods that the currently selected mod depends on.
 * The _Dependent mods_ list shows all mods that depend on the currently selected mod.
-* You can choose to ignore specific dependencies by checking the "Ignored" checkbox.
-* You can double click on a mod, to select the respective mod in the mod-list.
-* You can directly enable/disabled dependencies by clicking the check-box.
-* You can choose to either view the real dependency or the primary duplicate (only if the "duplicate mod id workaround" is enabled in the [Settings](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Getting-started#setup)).
+* You can choose to **ignore specific dependencies by checking the "Ignored"** checkbox.
+* You can **double click on a mod, to select the respective mod** in the mod-list.
+* You can directly **enable/disabled dependencies** by clicking the check-box.
+* You can choose to either **view the real dependency or the primary duplicate** (only if the "duplicate mod id workaround" is enabled in the [Settings](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Getting-started#setup)).
 
 ![AML - Dependency viewer](https://user-images.githubusercontent.com/936992/74284769-c22b4b00-4d24-11ea-87c9-43756f9f2f21.png)
