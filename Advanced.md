@@ -1,9 +1,14 @@
 ## Content
 
+* [Quick toggle arguments](#quick-arguments)
 * [Handling duplicates (mods with the same ID)](#duplicate-id-workaround)
 * [Cleaning mods](#clean-mods)
 
 ***
+
+## Quick toggle arguments <a name="quick-arguments"/>
+
+[TODO]
 
 ## Handling duplicates (mods with the same ID) (v1.4) <a name="duplicate-id-workaround"/>
 
