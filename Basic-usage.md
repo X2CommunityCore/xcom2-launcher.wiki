@@ -1,6 +1,7 @@
 ## Content
 
 * [Working with the mod list](#modlist)
+* [Using categories](#categories)
 * [Mod state filters](#State-Filters)
 * [Mod Dependencies](#Dependencies)
 
@@ -25,6 +26,10 @@
 ### Context menu
 
 The context menu (3) may show different options, depending on the type of mod (local/Workshop) and on how many mods are selected (single/multiple).
+
+## Using categories <a name="categories"/>
+
+[TODO]
 
 ## Mod state filters (v1.4) <a name="State-filters"/>
 You can easily filter mods by their current state (duplicate, new, conflict etc) by clicking the desired control from the state filter bar.
