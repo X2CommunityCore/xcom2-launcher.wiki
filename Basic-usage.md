@@ -20,7 +20,7 @@
 * Right click on a column header (2) to **show/hide different columns**.
 * Right click on a column header (2) and select "Filtering" to **apply specific filters**.
 * Quick **search a mod** by using the text filter (4).
-* Use the state filters (5) to quickly **find all mods with a specific mod state** ("Show state filters" checkbox (6) must be enabled).
+* Use the [mod state filters](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Basic-usage#State-Filters) (5) to quickly **find all mods with a specific mod state** ("Show state filters" checkbox (6) must be enabled).
 
 ### Context menu
 
