@@ -1,3 +1,6 @@
+Here you can find some basic troubleshooting tips.   
+If you need additional support, you are welcome to join [our Discord channel](https://discord.gg/QHSVGRn) on the "XCOM 2 Modding" server.
+
 ## Content
 
 * [Application not starting](#app-not-starting)
