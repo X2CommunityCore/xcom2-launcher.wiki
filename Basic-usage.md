@@ -1,9 +1,14 @@
 ## Content
 
+* [Working with the mod list](#modlist)
 * [Mod state filters](#State-Filters)
 * [Mod Dependencies](#Dependencies)
 
 ***
+
+## Working with the mod list <a name="modlist"/>
+
+[TODO]
 
 ## Mod state filters (v1.4) <a name="State-filters"/>
 You can easily filter mods by their current state (duplicate, new, conflict etc) by clicking the desired control from the state filter bar.
