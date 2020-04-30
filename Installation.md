@@ -14,6 +14,14 @@ If you are already using AML and want to update you existing version to a new ve
 * Extract **all files** from the ZIP archive into the existing AML folder and make sure that you **overwrite all existing files**.
 * If you copy files from one AML folder to another (instead of extracting a fresh archive), be careful that you do not accidentally overwrite the `settings.json` file that contains your most up to date AML configuration.
 
+**Compatibility note:**   
+The `settings.json` file that contains the current configuration is _guaranteed_ to be compatible with newer versions that share the same major version number. However, settings from a newer version may not be compatible with an older version of any version number.
+
+Examples: 
+- **1**.3.2 -> **1**.4.0 = Compatible when major version is identical
+- **1**.4.0 -> **2**.0.0 = Probably NOT compatible when major version is different
+- 1.4.0 -> 1.3.2 = Likely NOT compatible when switching back to older version
+
 ## Using multiple versions alternately
 
 If you decide to try out a new version before overwriting your old installation **(recommended for alpha/beta releases)**:
