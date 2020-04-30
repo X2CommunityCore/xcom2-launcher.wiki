@@ -1,6 +1,7 @@
 ## Content
 
 * [Working with the mod list](#modlist)
+* [Mod info panel](#modinfo)
 * [Using categories](#categories)
 * [Mod state filters](#State-Filters)
 * [Mod Dependencies](#Dependencies)
@@ -9,7 +10,7 @@
 
 ## Working with the mod list <a name="modlist"/>
 
-![2020-04-26 20_05_03-Window - Kopie](https://user-images.githubusercontent.com/936992/80316083-fe3a5c00-87fb-11ea-9904-44dc93982498.png)
+![Mod list](https://user-images.githubusercontent.com/936992/80316083-fe3a5c00-87fb-11ea-9904-44dc93982498.png)
 
 ### Mod list functions
 
@@ -27,6 +28,85 @@
 
 The context menu (3) may show different options, depending on the type of mod (local/Workshop) and on how many mods are selected (single/multiple).
 
+![Context menu](https://user-images.githubusercontent.com/936992/80753200-28a65500-8b2d-11ea-9361-1fb1188d80e0.png)
+
+### Mod list columns
+
+While most columns are pretty self explanatory, some others may require some additional explanation.
+
+[TODO]
+
+#### Name
+
+#### Author
+
+#### Category
+
+#### ID
+
+#### Workshop ID
+
+#### State
+
+#### Source
+
+#### Order
+
+#### Size
+
+#### Has backups
+
+#### Hidden
+
+#### Tags
+
+#### Path
+
+#### Date created
+
+#### Date added
+
+#### Last update
+
+#### Browser link
+
+#### Steam link
+
+#### 
+
+## Mod info panel <a name="modinfo"/>
+
+The mod info panel on the bottom of the screen displays information about the currently selected mod. The different tab pages are explained below.
+
+![Mod info panel](https://user-images.githubusercontent.com/936992/80750560-98fea780-8b28-11ea-8afc-f0a0d35e6e14.png)
+
+### Info
+Shows some basic information about the mod. You can edit the description by just typing into the text box. This can be useful to make some personal notes with respect to this mod.
+
+* Save - Save any changes you made to the description
+* Undo - Revert all changes that were made after saving the last time
+* You can restore the original description by clearing/deleting all text and then updating the mod.
+
+### Readme
+
+Contains additional information if the author of the mod provided any.
+
+### Inspect
+
+Contains a compact overview of all available mod information and some internally used mod attributes. Most of the relevant mod information is available/accessible through the mod list and the other mod info panel tabs, so there is rarely a reason to look at this. 
+
+### Config 
+
+-> See [Advanced->Mod configuration](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Advanced#mod-configuration)
+
+### Changelog
+
+The change log tab displays the mods version/update history that is also display on the Steam Workshop page of the mod.
+
+### Dependencies 
+
+-> See [Basic usage -> Dependencies](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Basic-usage#Dependencies)
+
 ## Using categories <a name="categories"/>
 
 [TODO]
@@ -43,7 +123,7 @@ You can easily filter mods by their current state (duplicate, new, conflict etc)
 ![AML - Mod state filter and overview](https://user-images.githubusercontent.com/936992/74283052-880c7a00-4d21-11ea-9ac2-91831e59cb49.png)
 
 ## Mod Dependencies (v1.4) <a name="Dependencies"/>
-The "Dependencies" overview panel shows dependent mods and required mods for the current selection.
+The "Dependencies" tab from the mod overview panel shows all dependent mods and required mods for the current selection.
 
 * The _Required mods_ list shows all mods that the currently selected mod depends on.
 * The _Dependent mods_ list shows all mods that depend on the currently selected mod.
