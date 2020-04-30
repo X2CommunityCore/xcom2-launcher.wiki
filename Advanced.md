@@ -1,12 +1,17 @@
 ## Content
 
 * [Quick toggle arguments](#quick-arguments)
+* [Mod configuration](#mod-configuration)
 * [Handling duplicates (mods with the same ID)](#duplicate-id-workaround)
 * [Cleaning mods](#clean-mods)
 
 ***
 
 ## Quick toggle arguments <a name="quick-arguments"/>
+
+[TODO]
+
+## Mod configuration <a name="mod-configuration"/>
 
 [TODO]
 
