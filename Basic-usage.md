@@ -4,7 +4,7 @@
 * [Mod info panel](#modinfo)
 * [Using categories](#categories)
 * [Mod state filters](#State-Filters)
-* [Mod Dependencies](#Dependencies)
+* [Mod Dependencies](#Mod-Dependencies)
 
 ***
 
@@ -124,7 +124,7 @@ You can easily filter mods by their current state (duplicate, new, conflict etc)
 
 ![AML - Mod state filter and overview](https://user-images.githubusercontent.com/936992/74283052-880c7a00-4d21-11ea-9ac2-91831e59cb49.png)
 
-## Mod Dependencies (v1.4) <a name="Dependencies"/>
+## Mod Dependencies (v1.4) <a name="Mod-Dependencies"/>
 
 The "Dependencies" tab from the mod overview panel shows all dependent mods and required mods for the current selection.
 
