@@ -81,6 +81,7 @@ The mod info panel on the bottom of the screen displays information about the cu
 ![Mod info panel](https://user-images.githubusercontent.com/936992/80750560-98fea780-8b28-11ea-8afc-f0a0d35e6e14.png)
 
 ### Info
+
 Shows some basic information about the mod. You can edit the description by just typing into the text box. This can be useful to make some personal notes with respect to this mod.
 
 * Save - Save any changes you made to the description
@@ -112,6 +113,7 @@ The change log tab displays the mods version/update history that is also display
 [TODO]
 
 ## Mod state filters (v1.4) <a name="State-filters"/>
+
 You can easily filter mods by their current state (duplicate, new, conflict etc) by clicking the desired control from the state filter bar.
 
 * You can select **multiple filters** at once.
@@ -123,6 +125,7 @@ You can easily filter mods by their current state (duplicate, new, conflict etc)
 ![AML - Mod state filter and overview](https://user-images.githubusercontent.com/936992/74283052-880c7a00-4d21-11ea-9ac2-91831e59cb49.png)
 
 ## Mod Dependencies (v1.4) <a name="Dependencies"/>
+
 The "Dependencies" tab from the mod overview panel shows all dependent mods and required mods for the current selection.
 
 * The _Required mods_ list shows all mods that the currently selected mod depends on.
