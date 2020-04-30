@@ -22,6 +22,15 @@ If you upgrade (overwrite) an AML version without Chimera Squad support (say v1.
 
 AML supports anonymous error reporting. It really helpes us to identify issues, so please consider enabling that feature. 
 
-## Setup <a name="setup"/>
+## Startup
+
+As soon as the AML main windows shows up, AML will automatically start searching for new mods and also update/refresh information for all existing mods.  
+This process is essentially the same as manually selecting `File -> Search for new mods` and then `File -> Update mod information` from the main menu bar.
+
+## Settings <a name="setup"/>
+
+The first thing you might want to check is the settings dialog. 
 
 [TODO]
+
+![2020-04-30 21_00_31-Window](https://user-images.githubusercontent.com/936992/80748729-ae260700-8b25-11ea-9367-c0ba7d74cb3b.png)
