@@ -34,21 +34,37 @@ The context menu (3) may show different options, depending on the type of mod (l
 
 While most columns are pretty self explanatory, some others may require some additional explanation.
 
-[TODO]
+[WORK IN PROGRESS...]
 
 #### Name
 
+This is the name of mod as reported from the Steam workshop. For local mods, the "title" from the `.XComMod` file is used. 
+
+The name can be changed by double-clicking. To restore the original mod name, clear all text and press enter. 
+
 #### Author
+
+This is the name of the mod author as reported from the Steam workshop. For local mods, author name is set to "Unknown".
 
 #### Category
 
+Each mod can me assigned to a user definable category. See [Using categories](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Basic-usage#categories).
+
 #### ID
+
+
 
 #### Workshop ID
 
+This is the unique identifier from the Steam workshop.
+
 #### State
 
+
+
 #### Source
+
+Indicates if the mod was downloaded from the Workshop (located in the workshop mod folder) or if it was manually added to one of the user defined local mod folders.
 
 #### Order
 
@@ -64,7 +80,11 @@ While most columns are pretty self explanatory, some others may require some add
 
 #### Date created
 
+Represents the point in time, the mod was added to the workshop. For local mods, it is determined by the creation date/time of the mod folder.
+
 #### Date added
+
+Represents the point in time, the user subscribed to the mod on the Steam workshop. For local mods, it is set to the time when the mod was detected/added by AML.
 
 #### Last update
 
@@ -98,7 +118,7 @@ Contains a compact overview of all available mod information and some internally
 
 ### Config 
 
--> See [Advanced->Mod configuration](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Advanced#mod-configuration)
+-> See [Mod configuration](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Advanced#mod-configuration)
 
 ### Changelog
 
@@ -106,7 +126,7 @@ The change log tab displays the mods version/update history that is also display
 
 ### Dependencies 
 
--> See [Basic usage -> Dependencies](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Basic-usage#Dependencies)
+-> See [Dependencies](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Basic-usage#Dependencies)
 
 ## Using categories <a name="categories"/>
 
