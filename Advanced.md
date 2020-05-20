@@ -1,13 +1,32 @@
 ## Content
 
-* [Quick toggle arguments](#quick-arguments)
+* [Launch arguments](#launch-arguments)
 * [Mod configuration](#mod-configuration)
 * [Handling duplicates (mods with the same ID)](#duplicate-id-workaround)
 * [Cleaning mods](#clean-mods)
 
 ***
 
-## Quick toggle arguments <a name="quick-arguments"/>
+## Launch arguments <a name="launch-arguments"/>
+
+[WIP]
+
+Starting the game with different Launch Arguments allows you to change its behavior. Launch Arguments can be specified in AML's settings.
+
+* -review  
+This argument is used by default, it starts the game in the "for common people" mode. Without this launch argument, the game will start in developer mode, allowing access to Tactical Quick Launch and Debug Strategy Start. If you don't mind your main menu being a little bit more cluttered, it is perfectly fine to remove the -review launch argument forever.
+* -noRedscreens  
+This argument is used by default, it disables redscreens, which are commonly used for debugging. The game tends to spam a lot of largely irrelevant redscreens, so it's typical to have redscreens disabled most of the time.
+* -allowconsole  
+Allows opening the console by pressing the tilde ~ key. The console is a useful tool all-around. TODO: Link to article with commonly used console commands.
+* -nostartupmovies  
+Allows the game to start significantly faster by disabling intro videos when the game starts.
+* -autoDebug  and -noSeekFreeLoading - see Unreal Debugger.
+* -log  
+Opens the game's Launch.log file as a separate console application. Can be useful for monitoring logs in real-time.
+* -language=INT 
+Allows starting the game in a different locale.
+
 
 [TODO]
 
