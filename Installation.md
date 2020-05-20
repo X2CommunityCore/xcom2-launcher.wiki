@@ -1,4 +1,4 @@
-The first step is (obviously) to [download the desired release](https://github.com/X2CommunityCore/xcom2-launcher/releases). There should be a zip archive available from the "Assets", just below the release notes.
+The first step is (obviously) to [download the latest stable release](https://github.com/X2CommunityCore/xcom2-launcher/releases/latest). There should be a zip archive available from the "Assets" section, just below the release notes. 
 
 ## General procedure
 
