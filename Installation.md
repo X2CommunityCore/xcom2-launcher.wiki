@@ -29,3 +29,5 @@ If you decide to try out a new version before overwriting your old installation 
 * Perform the steps as you would for a fresh installation.
 * If you want to try and run the new version with your existing configuration, copy the file `settings.json` from your existing version to the new folder.
 * As the settings file resides locally in each AML folder, changes are obviously not synchronized between different AML installations.
+
+### -> Continue with [Getting started](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Getting-started)
