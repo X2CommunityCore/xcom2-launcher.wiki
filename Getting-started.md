@@ -27,6 +27,8 @@ AML supports anonymous error reporting. It really helpes us to identify issues, 
 As soon as the AML main windows shows up, AML will automatically start searching for new mods and also update/refresh information for all existing mods.  
 This process is essentially the same as manually selecting `File -> Search for new mods` and then `File -> Update mod information` from the main menu bar.
 
+**Hint:** You can use "Tools->Import active mods" to enable all mods, that have been active since the last time XCOM was started (either from the default launcher or from another copy of AML). 
+
 ## Settings <a name="setup"/>
 
 The first thing you might want to check is the settings dialog. 
