@@ -156,3 +156,5 @@ The "Dependencies" tab from the mod overview panel shows all dependent mods and 
 * You can choose to either **view the real dependency or the primary duplicate** (only if the "duplicate mod id workaround" is enabled in the [Settings](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Getting-started#setup)).
 
 ![AML - Dependency viewer](https://user-images.githubusercontent.com/936992/74284769-c22b4b00-4d24-11ea-87c9-43756f9f2f21.png)
+
+### -> Continue with [Advanced](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Advanced)
