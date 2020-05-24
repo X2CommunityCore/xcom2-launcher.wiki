@@ -34,3 +34,5 @@ The first thing you might want to check is the settings dialog.
 [TODO]
 
 ![2020-04-30 21_00_31-Window](https://user-images.githubusercontent.com/936992/80748729-ae260700-8b25-11ea-9367-c0ba7d74cb3b.png)
+
+### -> Continue with [Basic usage](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Basic-usage)
