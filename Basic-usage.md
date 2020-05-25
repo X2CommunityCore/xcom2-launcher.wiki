@@ -32,67 +32,68 @@ The context menu (3) may show different options, depending on the type of mod (l
 
 ### Mod list columns
 
-While most columns are pretty self explanatory, some others may require some additional explanation.
+While most columns are pretty self explanatory, others may require some additional explanation.
 
-[WORK IN PROGRESS...]
-
-#### Name
-
-This is the name of mod as reported from the Steam workshop. For local mods, the "title" from the `.XComMod` file is used. 
-
+* **Name**  
+This is the name of mod as reported from the Steam workshop. For local mods, the "title" from the `.XComMod` file is used.  
 The name can be changed by double-clicking. To restore the original mod name, clear all text and press enter. 
 
-#### Author
-
+* **Author**   
 This is the name of the mod author as reported from the Steam workshop. For local mods, author name is set to "Unknown".
 
-#### Category
-
+* **Category**   
 Each mod can me assigned to a user definable category. See [Using categories](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Basic-usage#categories).
 
-#### ID
+* **ID**   
+The ID corresponds to the file name of the `.XComMod` file that is located in the mod folder.
 
-
-
-#### Workshop ID
-
+* **Workshop ID**   
 This is the unique identifier from the Steam workshop.
 
-#### State
+* **State**
+  * **Not installed:** A mod is flagged as "Not installed" when the mod folder no longer exists, or when the XComMod file is missing.
+  * **Not loaded**: A mod is flagged as "Not loaded" when the mods installation folder is no longer located in one of the configured mod directories (Option->Settings).
+  * **Missing dependency**: A mod will indicate a "Missing dependency", when not all required mods are enabled or installed. See [Mod-Dependencies](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Basic-usage#Mod-Dependencies).
+  * **Conflicted**: A pair of mods are flagged as "Conflicted", when the class overrides are likely to cause issues.
+  * **Duplicate**: A pair of mods are flagged as "Duplicate", when the IDs of those mods are identical, because those are supposed to be unique. See [Handling duplicates](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Advanced#duplicate-id-workaround).
+  * **New**: Mods are flagged as "New", when they were added during the last mod import/update process.  
+The "New" flag for all mods will be removed after AML has been restarted.  
+The "New" flag for a single mod will be removed when it is selected.
 
-
-
-#### Source
-
+* **Source**   
 Indicates if the mod was downloaded from the Workshop (located in the workshop mod folder) or if it was manually added to one of the user defined local mod folders.
 
-#### Order
+* **Order**
 
-#### Size
+* **Size**  
+For Steam mods, AML will preferably use the size that is reported from the Workshop. For local mods, the size of the mod folder including all sub-folders is used.
 
-#### Has backups
+* **Has backups**
 
-#### Hidden
+* **Hidden**  
+A mod will be automatically hidden, when it is no longer available and the mod state was set to wither "Not installed" or "Not loaded".  
+Mods can manually be (un-)hidden using the mod lists context menu.  
+Hidden mods can be shown by activating "Options -> Show hidden mods".
 
-#### Tags
+* **Tags**
 
-#### Path
+* **Path**  
+The directory where the mod is located.
 
-#### Date created
+* **Date created**  
+Represents the point in time, the mod was added to the Steam Workshop. For local mods, it is determined by the creation date/time of the mod folder.
 
-Represents the point in time, the mod was added to the workshop. For local mods, it is determined by the creation date/time of the mod folder.
+* **Date added**  
+Represents the point in time, the user subscribed to the mod on the Steam Workshop. For local mods, it is set to the time when the mod was detected/added by AML.
 
-#### Date added
+* **Last update**
+Represents the point in time, the mod was last updated according to the Steam Workshop. For local mods, it is determined by the date and time the mod directory was last written to.
 
-Represents the point in time, the user subscribed to the mod on the Steam workshop. For local mods, it is set to the time when the mod was detected/added by AML.
+* **Browser link**
+URL that opens the mods Workshop page in the default browser. Format is `https://steamcommunity.com/sharedfiles/filedetails/?id=00000000`, where `00000000` is the mods Workshop ID.
 
-#### Last update
-
-#### Browser link
-
-#### Steam link
-
-#### 
+* **Steam link**
+URL that opens the mods Workshop page in the Steam application. Format is `steam://url/CommunityFilePage/00000000`, where `00000000` is the mods Workshop ID.
 
 ## Mod info panel <a name="modinfo"/>
 
