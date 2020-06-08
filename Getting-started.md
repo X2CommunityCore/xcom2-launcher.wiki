@@ -1,7 +1,8 @@
 ## Content
 
 * [Welcome Dialog](#welcome)
-* [Setup](#setup)
+* [Startup](#startup)
+* [Settings / configuration](#setup)
 
 ***
 
@@ -20,21 +21,49 @@ If you upgrade (overwrite) an AML version without Chimera Squad support (say v1.
 
 ### Error reporting
 
-AML supports anonymous error reporting. It really helpes us to identify issues, so please consider enabling that feature. 
+AML supports anonymous error reporting. It really helps us to identify issues, so please consider enabling that feature. 
 
-## Startup
+## Startup <a name="startup"/>
 
-As soon as the AML main windows shows up, AML will automatically start searching for new mods and also update/refresh information for all existing mods.  
+AML will try to automatically detect the games installation directory. If this fails, a warning dialog similar to "Could not detect path to installation directory" will show up and you have to [configure the directory manually](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Troubleshooting#no-gamedir).
+
+As soon as the main windows shows up, AML will automatically start searching for new mods and also update/refresh information for all existing mods.  
 This process is essentially the same as manually selecting `File -> Search for new mods` and then `File -> Update mod information` from the main menu bar.
+
+If AML is unable to detect the default mod directory and/or doesn't find any mods, [try to select the correct mod folder(s) manually](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Troubleshooting#no-mods).
 
 **Hint:** You can use "Tools->Import active mods" to enable all mods, that have been active since the last time XCOM was started (either from the default launcher or from another copy of AML). 
 
-## Settings <a name="setup"/>
+If you started (this copy of) AML for the first time, you might want to take a look at the settings dialog.
 
-The first thing you might want to check is the settings dialog. 
+## Settings <a name="settings"/>
 
-[TODO]
+[WIP]
 
 ![2020-04-30 21_00_31-Window](https://user-images.githubusercontent.com/936992/80748729-ae260700-8b25-11ea-9367-c0ba7d74cb3b.png)
+
+### Game Options
+
+* Base Path
+* Mod Directories
+* Active Arguments
+* Quick toggle arguments
+
+### Application
+
+* Check for updates
+* Include Pre-Release updates
+* Send anonymous error reports
+* Allow multiple instances
+* Close after launch
+
+### Usability
+
+* Show hidden mods
+* Auto-number mod indexes
+* Never import tags and categories
+* Use mod-specific categories
+* Use translucent mod-list selection
+* Enable duplicate mod ID workaround
 
 ### -> Continue with [Basic usage](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Basic-usage)
