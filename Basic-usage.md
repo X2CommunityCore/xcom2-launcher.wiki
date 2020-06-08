@@ -127,7 +127,7 @@ The change log tab displays the mods version/update history that is also display
 
 ### Dependencies 
 
--> See [Dependencies](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Basic-usage#Dependencies)
+-> See [Dependencies](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Basic-usage#Mod-Dependencies)
 
 ## Using categories <a name="categories"/>
 
