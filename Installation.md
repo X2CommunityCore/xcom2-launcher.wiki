@@ -5,11 +5,11 @@ The first step is (obviously) to [download the latest stable release](https://gi
 If you are installing AML for the first time or you want to have a "fresh" installation:
 
 * Extract **all files** from the ZIP archive into a folder of your choice. The only restriction is, that AML requires a **folder with write access**. The safest option is, to create a folder on your Desktop. **Avoid system folders** like `c:\Program Files\` or `c:\Windows`.
-* There is no installer. You can just start the "XCOM2 Launcher" application (`XCOM2 Launcher.exe`).
+* There is no installer. You can just start the "XCOM2 Launcher" application (`XCOM2 Launcher.exe`). If you can not find the application (.exe) file, you probably managed to download the wrong archive (containing the source code only). 
 
 ## Updating an existing version
 
-If you are already using AML and want to update you existing version to a new version:
+If you are already using AML and want to update your existing version to a new version:
 
 * Extract **all files** from the ZIP archive into the existing AML folder and make sure that you **overwrite all existing files**.
 * If you copy files from one AML folder to another (instead of extracting a fresh archive), be careful that you do not accidentally overwrite the `settings.json` file that contains your most up to date AML configuration.
@@ -19,7 +19,7 @@ The `settings.json` file that contains the current configuration is _guaranteed_
 
 Examples: 
 - **1**.3.2 -> **1**.4.0 = Compatible when major version is identical
-- **1**.4.0 -> **2**.0.0 = Probably NOT compatible when major version is different
+- **1**.4.0 -> **2**.0.0 = Potentially NOT (fully) compatible when major version is different
 - 1.4.0 -> 1.3.2 = Likely NOT compatible when switching back to older version
 
 ## Using multiple versions alternately
