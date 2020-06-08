@@ -7,6 +7,7 @@ If you need additional support, you are welcome to join [our Discord channel](ht
   * [Dialog "Please start steam first!" appears](#please-start-steam-first)
   * [Dialog "XCOM2 Launcher.exe - System Error" appears](#launcher-system-error)
 * [Misc](#misc)
+  * [AML was unable to detect the installation directory](#no-gamedir)
   * [AML does not find any mods](#no-mods)
 
 ***
@@ -37,6 +38,10 @@ If an error dialog similar to this is showing up, it is most likely caused by a 
 This can potentially be fixed by following [these instructions](https://blogs.msdn.com/b/astebner/archive/2008/08/28/8904493.aspx?Redirected=true). It may be required to completely remove the .net framework, restart and then perform a fresh install.
 
 ## Misc <a name="misc"/>
+
+### AML was unable to detect the installation directory <a name="no-gamedir"/>
+
+TODO
 
 ### AML does not find any mods <a name="no-mods"/>
 
