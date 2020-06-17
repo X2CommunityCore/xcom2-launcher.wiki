@@ -41,7 +41,15 @@ This can potentially be fixed by following [these instructions](https://blogs.ms
 
 ### AML was unable to detect the installation directory <a name="no-gamedir"/>
 
-TODO
+When starting AML for the first time, it tries to detect the installation directory of the game. If this (for some reason) doesn't work, you have to select the game directory manually.
+
+Open the settings dialog _Options->Settings_ from the main menu and click "Browse" next to the base game folder entry to select the correct folder. It should be a path similar to this 
+
+**XCOM 2:** `<steam folder>\steamapps\common\XCOM 2`  
+**XCOM Chimera Squad:** `<steam folder>\steamapps\common\XCOM-Chimera-Squad`
+
+where `<steam folder>` depends on the location of the steam library folder where XCOM has been installed. The default 
+library folder location is `c:\program files(x86)\steam`, But it may as well be something like `d:\steamgames\` if you have another steam library folder on drive d:.
 
 ### AML does not find any mods <a name="no-mods"/>
 
@@ -49,9 +57,10 @@ When starting AML for the first time, it tries to detect the path to the Steam m
 
 Open the settings dialog _Options->Settings_ from the main menu and check the mod folders. It should contain a folder similar to this 
 
-`<steam folder>\steamapps\workshop\content\268500`
+**XCOM 2:** `<steam folder>\steamapps\workshop\content\268500`  
+**XCOM Chimera Squad:** `<steam folder>\SteamApps\workshop\content\882100`
 
-where `<steam folder>` depends on the location of the steam library folder where XCOM 2 has been installed. The default 
+where `<steam folder>` depends on the location of the steam library folder where XCOM has been installed. The default 
 library folder location is `c:\program files(x86)\steam`, But it may as well be something like `d:\steamgames\` if you have another steam library folder on drive d:.
 
 As this is the folder where all Steam mods are installed, you will have to add it manually if it is missing.
