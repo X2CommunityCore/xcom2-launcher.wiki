@@ -72,8 +72,10 @@ For Steam mods, AML will preferably use the size that is reported from the Works
 
 * **Hidden**  
 A mod will be automatically hidden, when it is no longer available and the mod state was set to wither "Not installed" or "Not loaded".  
-Mods can manually be (un-)hidden using the mod lists context menu.  
-Hidden mods can be shown by activating "Options -> Show hidden mods".
+
+  * Mods can manually be (un-)hidden using the mod lists context menu. 
+  * Hidden mods can be shown by activating "Options -> Show hidden mods".
+  * This is a purely cosmetic feature, it does not change if or how mods are loaded.
 
 * **Tags**
 
