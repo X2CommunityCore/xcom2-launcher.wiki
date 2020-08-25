@@ -37,7 +37,9 @@ Allows starting the game in a different locale.
 ## Handling duplicates (mods with the same ID) (v1.4) <a name="duplicate-id-workaround"/>
 
 In some cases, it can be useful to have different versions of the same mod "installed" simultaneously. A good example is the [Community Highlander BETA](https://steamcommunity.com/sharedfiles/filedetails/?id=1796402257) that is required by some mods, while other mods only depend on the [stable CHL release](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495).   
-In the past, you had to uninstall the stable Highlander before using the BETA version. It was not possible to individually enable/disable mods that have the same mod ID, because the ID is the only criteria that is evaluated when XCOM checks if a mod should be loaded. AML provides a workaround for this limitation. 
+In the past, you had to uninstall the stable Highlander before using the BETA version. It was not possible to individually enable/disable mods that have the same mod ID, because the ID is the only criteria that is evaluated when XCOM checks if a mod should be loaded. 
+
+AML provides a workaround for this limitation. This will also prevent AML from warning about missing dependencies, because mods with the same ID are assumed to be interchangeable.
 
 **How do I use this feature?**
 
@@ -54,11 +56,12 @@ After selecting a _primary_ duplicate, the mod state of all related mods changes
 **Summary**
 
 - Using the AML workaround, it is possible to have multiple mods with the same mod identifier installed at the same time.
-- AML disables the duplicate mods by renaming the `.XComMod` files to `.XComMod-disabled`.
+- Prevents warning about missing dependencies if a mod relies on mod A but you want to use mod B that has the same ID.
 - If there is a group of mods that have identical identifiers, one mod can be marked as primary. This will effectively disable the other mod of that group.
 - Duplicates can be enabled/disabled using the mod list context menu.
 - AML handles (updated/detect etc.) disabled mod information files normally.
 - AML indicates which mods are using the workaround by assigning special mod states.
+- AML disables the duplicate mods by renaming the `.XComMod` files to `.XComMod-disabled`.
 
 ## Cleaning mods <a name="clean-mods"/>
 
