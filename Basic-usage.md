@@ -55,7 +55,8 @@ This is the unique identifier from the Steam workshop.
   * **Not loaded**: A mod is flagged as "Not loaded" when the mods installation folder is no longer located in one of the configured mod directories (Option->Settings).
   * **Missing dependency**: A mod will indicate a "Missing dependency", when not all required mods are enabled or installed. See [Mod-Dependencies](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Basic-usage#Mod-Dependencies).
   * **Conflicted**: A pair of mods are flagged as "Conflicted", when the class overrides are likely to cause issues.
-  * **Duplicate**: A pair of mods are flagged as "Duplicate", when the IDs of those mods are identical, because those are supposed to be unique. See [Handling duplicates](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Advanced#duplicate-id-workaround).
+  * **Duplicate**: A pair of mods are flagged as "Duplicate", when the IDs of those mods are identical, because those are supposed to be unique. 
+  * **Duplicate (primary), Duplicate (disabled)**: See [Handling duplicates](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Advanced#duplicate-id-workaround).
   * **New**: Mods are flagged as "New", when they were added during the last mod import/update process.  
 The "New" flag for all mods will be removed after AML has been restarted.  
 The "New" flag for a single mod will be removed when it is selected.
