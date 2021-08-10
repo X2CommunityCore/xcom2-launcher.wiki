@@ -11,6 +11,11 @@ You probably downloaded the wrong archive (containing the source code only). Go 
 
 Take a look at the [installation instructions](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Installation) for additional information.
 
+### How can I launch AML by clicking on "Play" on Steam
+
+Simply add the following line to the game's launch options
+*"C:\path\to\launcher\XCOM 2 Launcher.exe" %command%*
+
 ### Is there a way to use AML without Steam?
 
 Yes, there is an unofficial workaround. **Obviously, all Steam related AML functions won't work properly. Most of the Steam requests will "fail" silently, without any indication that something went "wrong".** Other than that, AML should work just fine and without complaining that it requires steam to start.
