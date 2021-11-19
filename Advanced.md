@@ -18,7 +18,7 @@ This argument is used by default, it starts the game in the "for common people" 
 * -noRedscreens  
 This argument is used by default, it disables redscreens, which are commonly used for debugging. The game tends to spam a lot of largely irrelevant redscreens, so it's typical to have redscreens disabled most of the time.
 * -allowconsole  
-Allows opening the console by pressing the tilde ~ key. The console is a useful tool all-around. TODO: Link to article with commonly used console commands.
+Allows opening the console by pressing the tilde ~ key. The console is a useful tool all-around. [Link to article with commonly used console commands](https://docs.google.com/document/d/1ENKGPkqFztt83iNmKQNmPNyMyjcd3aXjF6xnFQD2BKA/edit#heading=h.oawhgb5bp9ho).
 * -nostartupmovies  
 Allows the game to start significantly faster by disabling intro videos when the game starts.
 * -autoDebug  and -noSeekFreeLoading - see Unreal Debugger.
