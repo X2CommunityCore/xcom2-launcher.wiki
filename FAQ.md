@@ -23,7 +23,7 @@ Yes, there is an unofficial workaround. **Obviously, all Steam related AML funct
 
 There is a project that emulates the Steam interface. 
 
-1. Download [Goldberg_Lan_Steam_Emu_master--25d53b65.zip](https://gitlab.com/Mr_Goldberg/goldberg_emulator/-/jobs/594529993/artifacts/download) (this release has been quick-tested with AML and seems to work).
-2. Close AML.
+1. Download **Latest Build** of the [Goldberg Emulator](https://mr_goldberg.gitlab.io/goldberg_emulator/).
+2. Close AML, it's open.
 3. Extract the **steam_api64.dll** from the ZIP and overwrite the file in the AML folder with it.
 4. Start AML and test if it works.
