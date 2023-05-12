@@ -9,6 +9,7 @@ If you need additional support, you are welcome to join [our Discord channel](ht
 * [Misc](#misc)
   * [AML was unable to detect the installation directory](#no-gamedir)
   * [AML does not find any mods](#no-mods)
+  * [Error "Could not find file" after mod update processing](#could-not-find-file)
 
 ***
 
@@ -64,3 +65,11 @@ where `<steam folder>` depends on the location of the steam library folder where
 library folder location is `c:\program files(x86)\steam`, But it may as well be something like `d:\steamgames\` if you have another steam library folder on drive d:.
 
 As this is the folder where all Steam mods are installed, you will have to add it manually if it is missing.
+
+### Error "Could not find file" after mod update processing <a name="could-not-find-file"/>
+
+This error indicates, that one or more files in one or more of the mod-directories could not be accessed. Check the AML.log file for details. The log should provide information about what file caused the problem.
+
+* Windows has a 260 character path limit. Make sure, that the path to file in question is not longer.
+* Use the explorer to navigate to the file and check, if you are able to open it from there.
+* Consider checking your file system for errors.
