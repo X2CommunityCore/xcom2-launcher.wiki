@@ -19,11 +19,11 @@ Simply add the following line to the game's launch options
 
 ### Is there a way to use AML without Steam?
 
-Yes, there is an unofficial workaround. **Obviously, all Steam related AML functions won't work properly. Most of the Steam requests will "fail" silently, without any indication that something went "wrong".** Other than that, AML should work just fine and without complaining that it requires steam to start.
-
-There is a project that emulates the Steam interface. 
+Yes. 
 
 1. Download **Latest Build** of the [Goldberg Emulator](https://mr_goldberg.gitlab.io/goldberg_emulator/).
-2. Close AML, it's open.
-3. Extract the **steam_api64.dll** from the ZIP and overwrite the file in the AML folder with it.
-4. Start AML and test if it works.
+2. Close AML if it's open.
+3. Extract the **steam_api64.dll** from the .ZIP archive into the AML folder, overwriting the original file.
+4. Done, you can use AML without owning the game on Steam now.
+
+**Obviously, all Steam-related functions of the AML won't work properly. Most of the Steam requests will "fail" silently, without any indication that something went "wrong".** Other than that, AML should work just fine and without complaining that it requires steam to start.
